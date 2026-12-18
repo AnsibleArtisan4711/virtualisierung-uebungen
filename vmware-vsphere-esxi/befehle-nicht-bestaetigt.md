@@ -18,3 +18,5 @@ Prüfliste für den ersten Durchlauf in den Hyper-V-VMs: Befund und Datum eintra
 | 11 | `rollen_modell.py` (erfundenes Rollenmodell) | L; ESXi – | Dokumentation zu Rollen lesen |
 | 12 | `plan_zu_powercli.py` (Befehle nur als Text) | L (Text); PowerShell – | Befehle gegen die PowerCLI-Dokumentation prüfen |
 | 13 | `fehler_zuordnen.py` (Erfahrungswerte, erfundene Zeilen) | L | mit echten Protokollen testen |
+
+**Nachtrag 18.12.2026:** die Skripte liefen im Cloud-Container mit `qemu-img` und Python 3; die Ausgabe entsprach `beispiele/` bis auf Werte, die sich je Lauf ändern Nicht ausgeführt: ESXi, vCenter, PowerCLI und alle VMware-Befehle (nicht bestätigt), Aussagen zum kostenlosen ESXi (Quellen vom 20.11.2026, können sich ändern), Schreib- und Planungsaufgaben.  Es wurde keine externe Quelle gelesen.
