@@ -19,3 +19,5 @@ Prüfliste für den ersten Durchlauf in den Hyper-V-VMs: Befund und Datum eintra
 | 12 | `acl_modell.py` (erfundene Rollen); Benutzer, Rollen, Pfade in Proxmox | L (Modell); Proxmox – (nicht gelesen) | Dokumentation lesen und Modell angleichen |
 | 13 | `fehler_zuordnen.py` (Regeln aus Dokumentation und Erfahrung, Beispielzeilen erfunden) | L | mit echten Protokollen testen |
 | 14 | `plan_zu_befehlen.py` (Befehle nur als Text) | L (nur Textausgabe) | Befehlsform gegen `qm`-Handbuch prüfen |
+
+**Nachtrag 18.12.2026:** Im Container erneut ausgeführt: alle Skripte und Modelle der Module 01 bis 14. Nicht ausgeführt: alles auf Proxmox VE selbst (Weboberfläche, `qm`, `pct`, `pvesm`, `pvecm`, `vzdump`, Backup-Server, Cluster, Live-Migration), KVM, VLAN-aware Bridges und `ifreload -a`, `lvcreate` (Device-Mapper fehlte im Container), Hyper-V-Befehle für Nested.
