@@ -13,3 +13,5 @@ Prüfliste für den ersten Durchlauf in den Hyper-V-VMs: Befund und Datum eintra
 | 06 | `replica_rpo.py`; `beispiel_powershell.txt` (`Enable-VMReplication`, `Start-VMInitialReplication`, `Get-VMReplication`) | Modell ausgeführt; PowerShell: nicht ausgeführt | mit zwei Hosts testen |
 | 07 | `cau_plan.py`; `beispiel_powershell.txt` (`Add-CauClusterRole`, `Invoke-CauScan`, `Invoke-CauRun`) | Modell ausgeführt; PowerShell: nicht ausgeführt | im Labor testen |
 | 08 | `ausfalltest_plan.py`; `beispiel_powershell.txt` (`Get-ClusterNode`, `Get-ClusterGroup`, `Get-ClusterLog`, `Test-Cluster`) | Modell ausgeführt; PowerShell: nicht ausgeführt | Ausfalltests im Labor durchführen |
+
+**Nachtrag 18.12.2026:** Alle Modulskripte wurden im Cloud-Container (Ubuntu 24.04) erneut ausgeführt; die Ausgaben entsprachen `beispiele/` ohne Abweichung. Nicht ausgeführt: Windows Server, Failovercluster, Hyper-V, PowerShell (Befehle nur als Text in `beispiel_powershell.txt`), das Hyper-V-Labor, Planungs- und Schreibaufgaben. Das Quorum-Modell kennt nur die einfache Mehrheit. Es wurde keine externe Quelle gelesen.
